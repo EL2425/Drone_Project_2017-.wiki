@@ -79,7 +79,11 @@ The problem file used in this project can be found [here](https://github.com/EL2
 
 ## 2.4 - Solver
 
+The solver is to be set by the user. The default solver for ROSPlan is POPF, which is a temporal/numeric planner [[2]](https://github.com/KCL-Planning/ROSPlan/wiki).  
+
 ## 2.5 - Plan
+
+
 
 ## 2.6 - Dispatch
 
