@@ -6,7 +6,7 @@ The Planning Domain Definition Language (PDDL) was an attempt to standardize A.I
 
 As mentioned before, it is on the Domain file that the problem setup occurs. In such file, which must be writen in PDDL 2.1 if ROSPlan usage is sought,  we must state requirements, types, predicates and action. Note that each question mark defines a variable being used. When defining actions it is also important to note that, either normal or durative actions can be defined here (the latter one being used on our project). A sample of a Domain file with only three actions can be seen below:
 
-`  
+  
 
     (define (domain automated-search-rescue)
 	
