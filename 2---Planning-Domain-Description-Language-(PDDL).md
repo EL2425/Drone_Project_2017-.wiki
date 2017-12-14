@@ -47,10 +47,11 @@ As mentioned before, it is on the Domain file that the problem setup occurs. In 
 
 Domain files used in our project can be found [here](https://github.com/EL2425/Drone_Project_2017-/tree/master/planner/common/NewProblem).
 
-In our project durative actions were used so that we could make drone actions be dispatched in a parallel fashion. 
+In our project durative actions were used so that we could make drone actions be dispatched in a parallel fashion. Also for this project we had to define 5 actions namely: Takeoff, Land, Load, Unload and Move. We have also defined a function named "total-cost" so that we could minimize the number of actions chosen by the planner to solve a problem. To do so, each action had a fixed cost of 10, when being chosen, so that the planner would not make the drone takeoff, land and take off again before deciding to move for instance.   
 
 ## 2.3 - Problem File
 
+As said, in the problem file, we define the initial states and goals.
 
 
 ## 2.4 - Solver
