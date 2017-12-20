@@ -22,7 +22,7 @@ This section will be presenting all controllers used in this project so as it wi
 
 This section will be presenting results attained by the end of project course by means of graphs and video.
 
-## 6 - Conclusion
+## 6 Conclusion[6 Conclusion](https://github.com/EL2425/Drone_Project_2017-/wiki/6-Conclusion)
 
 This section will evaluate how well first expectations were matched by our results and also what would be the next envisioned enhancement directions.
 
