@@ -14,7 +14,7 @@ In this part the Planning Domain Description Language, will be covered. Such par
 
 This section will present the trajectory generation algorithm so as it will explain the reasoning behind the trajectory generation used by this project. 
 
-## 4 - Controllers
+## [4 - Controllers](https://github.com/EL2425/Drone_Project_2017-/wiki/4-Controllers)
 
 This section will be presenting all controllers used in this project so as it will cover tuning strategies adopted for drone control.     
 
