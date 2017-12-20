@@ -1,1 +1,1 @@
-## 3 Trajectory Generation
+# 3 Trajectory Generation
