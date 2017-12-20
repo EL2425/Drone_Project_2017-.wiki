@@ -1,4 +1,4 @@
-# Controllers
+# 4 Controllers
 
 The controller layer of this application handles the trajectory tracking part of the individual drones, i.e., determining a control input to the drone that takes the drone to a desired waypoint $(x, y, z)$ given by the trajectory generator.
 
