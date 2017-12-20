@@ -82,11 +82,10 @@ The problem file used in this project can be found [here](https://github.com/EL2
 The solver is to be set by the user. The default solver for ROSPlan is POPF, which is a temporal/numeric planner [[2]](https://github.com/KCL-Planning/ROSPlan/wiki). For this project we have decided to use the OPTIC solver which makes use of CPLEX. This solver was chosen as it could solve better the optimization function used in this project.   
 
 ## 2.5 - Plan
-(Explain about plan)
 
-If the above Domain and Problem files are called in the command line, this is what you should be seeing:
+Once the two files are provided to the planner, the plan is automatically created. For example, if the above Domain and Problem files are called in the command line, this is what you should be seeing:
 
- 
+![Plan-example](https://github.com/EL2425/Drone_Project_2017-/blob/master/Images/plan.png) 
 
 
 ## 2.6 - Dispatch
