@@ -10,7 +10,7 @@ This part will give a general overview of the project. First we will start by de
 
 In this part the Planning Domain Description Language, will be covered. Such part will give a concise overview of PDDL, will show some examples of the inputs and expected results, will explain how integration with ROS was done, and will finally go through some particularities of its usage in this project.
 
-## 3 - Trajectory Generation
+## [3 Trajectory Generation](https://github.com/EL2425/Drone_Project_2017-/wiki/3-Trajectory-Generation)
 
 This section will present the trajectory generation algorithm so as it will explain the reasoning behind the trajectory generation used by this project. 
 
