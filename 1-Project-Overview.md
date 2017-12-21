@@ -1,1 +1,14 @@
 # 1 Project Overview
+
+The Drone Search and Rescue Project was one of the projects conducted in the course EL2425 - Automatic Control-Project Course, Smaller Course. This project had the main objective of designing and implementing a multi-agent system composed by drones which would perform tasks mimicking a search and rescue scenario. More specifically, this project would simulate deliveries of supplies in several locations, which can be seen as rescue zones. Such tasks would have to be performed autonomously. The project should also ideally fulfill these requirements:     
+
+* Design and implement a multi-agent system capable of  transporting (virtual) supplies to selected regions.
+
+* Drones must work together without collision.
+
+* Plan of actions must be done automatically 
+
+The above goal was attained by implementation of a planner to plan the tasks to be accomplished automatically, together with a trajectory generator in order to generate the profile to be followed by the drone, and finally a set of controllers to make the drone follow the desired path avoiding minor disturbances. The project was thus organized in three main layers, namely: Planning, Trajectory Generation and Control, organized from high level to low level as below:
+
+     
+Then the major project division will be presented and explained. Finally, major results will be briefly discussed and future improvement directions presented.
