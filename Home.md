@@ -4,7 +4,7 @@ The Drone search and rescue project is part of the course EL2425 - Automatic Con
 
 ## [1 Project Overview](https://github.com/EL2425/Drone_Project_2017-/wiki/1---Project-Overview)
 
-This part will give a general overview of the project. First we will start by describing it and listing its final goals. Then the major project division will be presented and explained. Finally, major results will be briefly discussed and future improvement directions presented.
+This part will give a general overview of the project. First we will start by describing it and listing its final goals. Then the major project division will be presented and explained. Finally, major results will be briefly discussed.
 
 ## [2 Planning Domain Description Language (PDDL)](https://github.com/EL2425/Drone_Project_2017-/wiki/2---Planning-Domain-Description-Language-(PDDL))
 
