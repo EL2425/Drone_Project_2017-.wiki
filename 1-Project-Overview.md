@@ -10,5 +10,7 @@ The Drone Search and Rescue Project was one of the projects conducted in the cou
 
 The above goal was attained by implementation of a planner to plan the tasks to be accomplished automatically, together with a trajectory generator in order to generate the profile to be followed by the drone, and finally a set of controllers to make the drone follow the desired path avoiding minor disturbances. The project was thus organized in three main layers, namely: Planning, Trajectory Generation and Control, organized from high level to low level as below:
 
-     
-Then the major project division will be presented and explained. Finally, major results will be briefly discussed and future improvement directions presented.
+![Three Layers](https://github.com/EL2425/Drone_Project_2017-/blob/master/Images/threelay.png)
+
+Planning was done by means of PDDL, which will be explained more in section 2. The Trajectory generation was done by an optimization algorithm inspired by the artificial potential field method [[1]](http://journals.sagepub.com/doi/abs/10.1177/027836498600500106) and will be explained in more detail in section 3. Controllers were tuned for each drone, and were chosen to be PID controllers as these ones had shown good results. They will be explained in more detail in section 4.     
+ Finally, major results will be briefly discussed and future improvement directions presented.
