@@ -2,7 +2,7 @@
 
 The Drone search and rescue project is part of the course EL2425 - Automatic Control-Project Course, Smaller Course given at KTH during fall 2017. This Wiki will give a general overview of the project so as it will provide you the documentation for the main areas in this project. Such Wiki will be divided into 6 parts.
 
-## [1 Project Overview](https://github.com/EL2425/Drone_Project_2017-/wiki/1---Project-Overview)
+## [1 Project Overview](https://github.com/EL2425/Drone_Project_2017-/wiki/1-Project-Overview)
 
 This part will give a general overview of the project. First we will start by describing it and listing its final goals. Then the major project division will be presented and explained. Finally, major results will be briefly discussed.
 
