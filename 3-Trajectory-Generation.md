@@ -8,5 +8,5 @@ More specifically, in this project, the trajectory generation algorithm had to h
 
 Note that in our case, the goal would be a waypoint, whereas the obstacle would be another drone passing through our current controlled drone trajectory. The arrows pointing outwards from the obstacle are to represent the repulsive force, whereas the arrows pointing towards the goal can be seen as attractive forces. The resultant force is thus represented by the arrows pointing from the robot (in our case drone) towards the goal. This algorithm may get the robot trapped in local minima in case obstacles are of concave shape. As we are the ones defining what are the shapes of the obstacle, we have chosen the obstacle to have a convex shape encompassing the drone, in order to avoid this problem.   
 
-The two terms mentioned above can be expressed in the following manner:   
+  
      
