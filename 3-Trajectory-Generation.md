@@ -1,1 +1,5 @@
 # 3 Trajectory Generation
+
+In this project two different trajectory generation techniques were used. On the first versions of this project, the chosen trajectory generation algorithm was snap minimization [[1]](http://groups.csail.mit.edu/robotics-center/public_papers/Landry15.pdf), which was later substituted and then will not be explained in detail here. The second trajectory generation algorithm chosen was a modified version of the artificial potential field method [[2]](http://journals.sagepub.com/doi/abs/10.1177/027836498600500106), which is a stablished optimization algorithm for path planning in robotics. 
+
+More specifically, in this project, the trajectory generation algorithm had to handle two different expectations, namely: make each drone reach its own goal and account for obstacles when planning an optimal route.   
