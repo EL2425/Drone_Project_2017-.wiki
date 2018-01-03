@@ -91,5 +91,5 @@ The plan used in this project is a bit more complex and can be deployed by using
 
 ## 2.6 - Dispatch
 
-
+Once we have the plan made by the planner, we must now dispatch all the actions so that drones will execute them. Actions has been dispatched by means of the action_process.py file, which can be found [here](https://github.com/EL2425/Drone_Project_2017-/blob/master/planner/src/action_process.py). This file also makes use of the files action_dict.msg and action_msg.msg, which can be found [here](https://github.com/EL2425/Drone_Project_2017-/tree/master/planner/msg). 
      
