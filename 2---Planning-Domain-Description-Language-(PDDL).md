@@ -87,7 +87,7 @@ Once the two files are provided to the planner, the plan is automatically create
 
 ![Plan-example](https://github.com/EL2425/Drone_Project_2017-/blob/master/Images/plan.png) 
 
-The plan used in this project is a bit more complex and can be deployed by using files linked in section 2.2 and 2.3. The plan makes use the 5 actions listed in section 2.2. In its final version the plan is automatically generated for 4 crazyflies, 4 departure areas and 4 rescue zones, for which they will have to deliver resources and go back and land in departue areas. The plans alone do not care whether drones will collide or not in order to accomplish the plan, therefore the importance of the trajectory generation including obstacle avoidance.
+The plan used in this project is a bit more complex and can be deployed by using files linked in section 2.2 and 2.3. The plan makes use of the 5 actions listed in section 2.2. In its final version the plan is automatically generated for 4 crazyflies, 4 departure areas and 4 rescue zones, for which they will have to deliver resources and go back and land in departue areas. The plans alone do not care whether drones will collide or not in order to accomplish the plan, therefore the importance of the trajectory generation including obstacle avoidance.
 
 ## 2.6 - Dispatch
 
