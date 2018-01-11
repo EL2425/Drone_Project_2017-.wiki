@@ -18,4 +18,4 @@ Planning was done by means of PDDL, which will be explained more in section 2. T
 
 On which marked squares delimit major layers with some important feature to be explained.
 
-Final result of this project was then the coordination of 4 drones, departing from 4 different locations and delivering 3 different types of virtual supplies concurrently to 4 rescue zones. Results attained can be seen more in depth in section 5.        
+Final result of this project was then the coordination of 4 drones, departing from 4 different locations and delivering 3 different types of virtual supplies concurrently to 4 rescue zones. Results attained will be discussed in section 5.        
