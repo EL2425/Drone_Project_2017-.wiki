@@ -12,7 +12,7 @@ The terms mentioned above can be mathematically described in a cost function by 
 
 ![goal_seeking](https://latex.codecogs.com/gif.latex?Q_2%5Cleft%20%5C%7C%20X-X_%7Btarget%7D%20%5Cright%20%5C%7C_2)
 <!--Q_2\left \| X-X_{target} \right \|_2--> 
-Where the capital letters above denote the position vector, being the first the actual position of the drone and the one denoted with "target", the current goal to be attained. Such term must be repeated for all drones and summed with the repulsive force:
+Where the capital letters above denote the position vector, being the first the actual position of the drone and the one denoted with "target", the current goal to be attained. Such term must be repeated for all drones, and then summed with the term bellow, which describes mathematically the "repulsive force":
 
 ![collision_avoidance ](https://latex.codecogs.com/gif.latex?%5Csum_%7Bcombinations%20%28i%2Cj%29%7D%5Cfrac%7B1%7D%7BQ_1%20%5Cleft%20%5C%7C%20x_i-x_j%20%5Cright%20%5C%7C_2%7D)
 
